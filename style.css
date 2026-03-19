@@ -1,0 +1,7 @@
+header{
+    background-image: url(images/shelter_header_banner.svg);
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+}
